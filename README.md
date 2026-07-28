@@ -2,7 +2,7 @@
 
 This repository contains my implementations of Compiler Construction assignments in C++.
 
-## Assignment
+## Assignments
 
 ### 1. Conversion of Regular Expression to NFA
 
