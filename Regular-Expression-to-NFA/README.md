@@ -73,7 +73,7 @@ A valid regular expression.
 
 ## Output
 
-![Program Output](Screenshot 2026-07-28 154254.png)
+![Program Output](images/output.png)
 
 ---
 
