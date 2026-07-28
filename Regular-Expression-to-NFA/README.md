@@ -73,7 +73,7 @@ A valid regular expression.
 
 ## Output
 
-The program constructs the corresponding NFA and displays its states and transitions.
+![Program Output](Screenshot 2026-07-28 154254.png)
 
 ---
 
